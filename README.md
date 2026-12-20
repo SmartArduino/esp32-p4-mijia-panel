@@ -102,6 +102,7 @@ IDF_PATH=/path/to/esp-idf bash test/run.sh
 
 - [ESPP4-A](https://github.com/SmartArduino/ESPP4-A)：这块开发板的资料、原理图和例程。
 - [esp32-p4-home-hub](https://github.com/SmartArduino/esp32-p4-home-hub)：不依赖云的本地 MQTT 智能家居中枢。
+- [esp32-p4-music-player](https://github.com/SmartArduino/esp32-p4-music-player)：同一块板子上的触摸屏音乐播放器，带封面和滚动歌词。
 - [esp32-p4-ha-panel](https://github.com/SmartArduino/esp32-p4-ha-panel)：Home Assistant 触摸面板。
 - [esp32-p4-airscope](https://github.com/SmartArduino/esp32-p4-airscope)：双频 Wi-Fi 和 BLE 扫描仪。
 - [xiaozhi-esp32-p4-a](https://github.com/SmartArduino/xiaozhi-esp32-p4-a)：小智 AI 语音助手移植。

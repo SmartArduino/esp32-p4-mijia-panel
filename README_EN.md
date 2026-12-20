@@ -75,7 +75,7 @@ They use hand-made fixed data and never log in to a real account. The last step 
 
 ## Related
 
-[ESPP4-A](https://github.com/SmartArduino/ESPP4-A) (board docs) · [esp32-p4-home-hub](https://github.com/SmartArduino/esp32-p4-home-hub) · [esp32-p4-ha-panel](https://github.com/SmartArduino/esp32-p4-ha-panel) · [esp32-p4-airscope](https://github.com/SmartArduino/esp32-p4-airscope) · [xiaozhi-esp32-p4-a](https://github.com/SmartArduino/xiaozhi-esp32-p4-a) · [PXA](https://github.com/SmartArduino/pxa-workspace/blob/master/README.en.md) · [awesome-esp32-p4](https://github.com/SmartArduino/awesome-esp32-p4)
+[ESPP4-A](https://github.com/SmartArduino/ESPP4-A) (board docs) · [esp32-p4-home-hub](https://github.com/SmartArduino/esp32-p4-home-hub) · [esp32-p4-ha-panel](https://github.com/SmartArduino/esp32-p4-ha-panel) · [esp32-p4-airscope](https://github.com/SmartArduino/esp32-p4-airscope) · [esp32-p4-music-player](https://github.com/SmartArduino/esp32-p4-music-player) · [xiaozhi-esp32-p4-a](https://github.com/SmartArduino/xiaozhi-esp32-p4-a) · [PXA](https://github.com/SmartArduino/pxa-workspace/blob/master/README.en.md) · [awesome-esp32-p4](https://github.com/SmartArduino/awesome-esp32-p4)
 
 ## License
 
