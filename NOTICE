@@ -1,0 +1,25 @@
+esp32-p4-mijia-panel
+Copyright 2026 SmartArduino
+
+Licensed under the Apache License, Version 2.0 (see LICENSE), except:
+
+- third_party/ESPP4-A (git submodule)
+  Board files for the ESPP4-A dev board. Apache-2.0, with exceptions listed
+  in third_party/ESPP4-A/NOTICE. components/p4_wireless is a proprietary
+  prebuilt library for the ESPP4-A module only
+  (third_party/ESPP4-A/components/p4_wireless/LICENSE).
+
+- third_party/wpa/rc4.c
+  RC4 from wpa_supplicant as shipped in ESP-IDF v5.5.3, with standalone
+  includes. Copyright Jouni Malinen and contributors, BSD license
+  (third_party/wpa/README).
+
+- main/font_cn.c
+  Glyph subset of Source Han Sans SC. SIL Open Font License 1.1
+  (main/font_cn.LICENSE.txt).
+
+- main/net.c, main/wifi_ui.c
+  Adapted from SmartArduino/esp32-p4-home-hub (Apache-2.0).
+
+This project is not affiliated with, endorsed by or supported by Xiaomi.
+"Mi Home", "Mijia" and "米家" are trademarks of Xiaomi Inc.
