@@ -107,6 +107,7 @@ IDF_PATH=/path/to/esp-idf bash test/run.sh
 - [esp32-p4-airscope](https://github.com/SmartArduino/esp32-p4-airscope)：双频 Wi-Fi 和 BLE 扫描仪。
 - [xiaozhi-esp32-p4-a](https://github.com/SmartArduino/xiaozhi-esp32-p4-a)：小智 AI 语音助手移植。
 - [PXA](https://github.com/SmartArduino/pxa-workspace)：给这块板子装上桌面和应用商城的应用系统。
+- [tessera-deck](https://github.com/SmartArduino/tessera-deck/tree/espp4-a)：电脑的触摸快捷键面板，用 USB 连接（移植自 MIT 开源项目，已编译通过，还没有上板测试）。
 - [awesome-esp32-p4](https://github.com/SmartArduino/awesome-esp32-p4)：ESP32-P4 开源项目列表。
 
 ## 许可
