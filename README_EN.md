@@ -18,6 +18,8 @@
 
 > **Status:** builds with ESP-IDF v5.5.3. Protocol encoding, the device catalogue, spec parsing, property handling and the UI click flow are covered by tests that run on a PC. **It has not been run on the board yet and has not been logged in to a real Mi Home account.** Treat it as a first test build, start with the offline demo, and please [report what you see](../../issues).
 
+**Board site:** [flash this firmware from the browser (beta)](https://p4a.doit.am/en/flash/?app=mijia) · [project page](https://p4a.doit.am/en/apps/mijia/) · [wiring and tutorials](https://p4a.doit.am/en/docs/)
+
 ## Read this first
 
 - **Unofficial.** Not affiliated with, endorsed by or supported by Xiaomi. "Mi Home" and "Mijia" are Xiaomi trademarks.
